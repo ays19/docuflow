@@ -1,0 +1,29 @@
+# Secrets & environment
+.env
+*.key
+*.pem
+credentials/
+
+# Python / Django / Selenium
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+selenium/reports/
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# UiPath local build & temp files
+uipath/**/.local/
+uipath/**/.settings/
+uipath/**/.screenshots/
+uipath/**/Exceptions_Screenshots/
+*.nupkg
+
+# Real/temp documents (never commit confidential files)
+inbox/
+temp/
